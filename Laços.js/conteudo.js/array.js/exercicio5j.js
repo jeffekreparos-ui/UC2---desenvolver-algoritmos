@@ -1,0 +1,1 @@
+let.pokemonsCaptorados =("pikachu","chamander","Bulbasaur ","Squirtle")

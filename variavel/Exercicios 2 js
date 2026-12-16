@@ -1,0 +1,3 @@
+let frase = "Aprender javescript é divertido "
+console.log(frase.toUpperCase())
+console.log(frase.toLowerCase())

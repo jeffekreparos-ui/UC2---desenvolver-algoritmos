@@ -1,0 +1,1 @@
+letlista["sansung","xiaomi","motorola",""]

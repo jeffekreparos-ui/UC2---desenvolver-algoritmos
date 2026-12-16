@@ -1,0 +1,91 @@
+// ======================================
+// 1. FUNÇÃO SIMPLES
+// =====================================
+// function = palavra utilizada para criar uma função
+// saudacao = nome d afunção
+// () = local dos parâmetros
+// {} = instruções(bloco de lógica) da função
+
+function saudacao(){
+    console.log(" Olá, estudante estudioso!")
+}
+
+// Para executar, precisamos CHAMAR a função
+saudacao()
+
+
+//============================================
+// 2. FUNÇÃO COM PARÂMETRO
+// ===========================================
+// Parâmetro é uma informação recebida pela função. É aquilo que a função vai precisar usar.
+
+function cumprimentar(nome){
+    console.log("Olá, " + nome + "!")
+}
+// Argumento é o valor enviado para  afunção
+cumprimentar("Adri pistolona")
+cumprimentar("Jeferson o sábio")
+cumprimentar("Eduardo o jovem")
+// A função é a mesma, apenas o nome (argumento) enviado é diferente
+//==============================================
+// 3. FUNÇÃO COM DOIS PARÂMETROS
+//==============================================
+function somar(a,b){
+    let resultado = a + b
+    console.log("Resultado é: ", resultado)
+}
+somar(10,5)
+somar(20,30)
+
+// a e b são os parâmetros, os números enviados são argumentos
+
+
+function multiplicar(a,b){
+    let resultado = a * b
+    console.log("Resultado é: ", resultado)
+}
+multiplicar(10,5)
+multiplicar(20,30)
+
+
+// ================================================
+// ENTENDENDO  O RETURN
+//==================================================
+
+// console.log()-> Mostra um resultado 
+// return -> devolve um resultado para que possamos utilizar novamente . Exemplinho:
+
+
+function multiplicar ( a1,b2){
+    return a1 * b2
+}
+
+// guardamos o retorno em uma variável
+
+let resultado2 = multiplicar( 5,4)
+console.log(resultado2) 
+
+// Podemos reutilizar o resultado 2
+ let dobro = resultado2 * 2 
+ console .log ( dobro)
+
+ //========================================
+ // O QUE EUMA ARROW FUNCTION 
+ // =======================================
+
+ // Arrow function é uma moderna e geralmentes mais compacta de escrever função em js. a palavra " arrow" significa " seta "em inglês.
+//"sete" em ingles. esse nome esta relacianado ao simbulo :=>
+    // A Logica é a mesma q que muda é a muda é a maneira de escrever. 
+
+const somarARROW = (B , C)=>{
+    RETURN B + C 
+}
+console.log (SomarArrow (10 , 5 ))
+
+// const calcular = (a ,c)=> {return b + c }
+//      |     |        |    |    |
+//      |     |        |    |    +--------Retorno
+//      |     |        |    +-------------Seta
+//      |     |        +------------------Parãmetro
+//      |     +---------------------------Nome da função 
+// +--------------------------------------Constante 

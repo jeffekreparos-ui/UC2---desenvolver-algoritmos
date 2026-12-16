@@ -1,0 +1,5 @@
+const pizza = " portuguesa "
+let valor = 75 
+const pizzaVoa =  false 
+let frase =' pizza de $ {valor} ´${pizzaVoa}'
+console 

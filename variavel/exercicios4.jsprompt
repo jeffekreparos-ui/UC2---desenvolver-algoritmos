@@ -1,0 +1,6 @@
+const prompt = requere("prompt sync)
+
+let.nome = prompt (" digite o nome do sobrevivente")
+let.objeto = prompt ("  objeto usado como arma usada ")
+let.pessoa = prompt ("pessoa que ira junto")
+let.veiculo = prompt ("trasporte ' )

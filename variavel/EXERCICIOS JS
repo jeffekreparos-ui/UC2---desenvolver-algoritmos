@@ -1,0 +1,2 @@
+let nomeCompleto = "jeferson Adriano Fek"
+console.log(nomeCompleto.length)

@@ -1,0 +1,15 @@
+// importa a biblioteca prompt-sync.
+const prompt= require("prompt-sync")()
+
+//solicita uma mensagem ao usuario 
+let mensagem= mensagem.tilowerCase()
+//includes() para vereficar se o texto contem urgente .
+
+if(mensagem.includes("urgente")){
+    // executa a frase abaixo se encontra urgente 
+    console.log("Mensagem prioritária!")
+
+}else{
+    console.log ("mensagem comum")
+}
+

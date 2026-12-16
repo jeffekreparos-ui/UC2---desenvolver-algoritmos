@@ -1,0 +1,31 @@
+//   OPERADORES  ARITIMETICOS 
+
+ /* 
+ Os operadores aritimeticos servem para fazer contas ; são eles 
+ * sonos -> +
+* subtração -> -
+* multiplicaçao -. *
+* divisão -> %
+
+*/
+
+
+ // importe prompt
+ const prompt = require("prompt-sync")()
+
+ // pedindo os numeros para o usuário 
+ let numero1 = Number(prompt("digite o primeiro numero:"))
+ let numero2 = Number(prompt("digital o segundo numero:"))
+
+ //realizando as operaçãoes 
+ //let soma = numero1 + numeros2
+ let subtração = numero1 - numero2
+  let multiplicaçao = numero1 * numero2
+  let divisão = numero1 / numero2 
+  let resto = numero1 % numero2
+
+  console.log("A soma è" + soma)
+  console.log("A subtração é" + subtração)
+  console.log("A multiplicação é " + multiplicaçao)
+console.log("A divisão é" + divisão)
+console.log("O resto da divisão é:" + resto)

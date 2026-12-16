@@ -1,0 +1,8 @@
+let passeioParque = [,"avaianas","cueca","bermuda",'camiseta']
+let entrevistaDeEmprego = ["sapato social","calça ", "camisa social"]
+let showAnoite = ["tenis","caça dins","cueca","camiseta"]
+let roupaDeCasa =["chinelo","bermuda","camiseta"]
+
+let guardardaRoupa = passeioParque , entrevistaDeEmprego,showAnoite, roupaDeCasa 
+
+console . log = (passeioParque,entrevistaDeEmprego,showAnoite,roupaDeCasa)

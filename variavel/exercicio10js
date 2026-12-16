@@ -1,0 +1,8 @@
+ let.nomeAlienígena = "crakem"
+ let.planetaOrigem = "saturno"
+ let.quantidadeOlhos = 6 
+ let.comidaTerrestreFavorita = "vegetais"
+ let. motivoDeVisita = "reconhecimento"
+ console.log( nomeAlienígena)
+ console.log (planetaOrigem)
+ CON

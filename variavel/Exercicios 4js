@@ -1,0 +1,7 @@
+const nomeGato = " Frajola"
+let brinquedosQuebrados = 5 
+const inventosCriados  =  10
+let estaorgulhoso = true
+let frase = "o gato " + nomeGato + " estava brincando e quebrou brinquedos " + brinquedosQuebrados + " e fez inventos " + inventosCriados + " estaorgulhoso "=
+ 
+console.log(frase)

@@ -1,0 +1,11 @@
+let Misty =[ Staryu , Psyduck ,Goldeen , Starmie]
+ let brock = [ Onix , Geodude , Vulpix]
+ let Jessie = [ Arbok , Wobbuffet , Lickitung]
+ let James = [ weezing , Victreebel , Cacnea , Chimecho]
+
+ console.log (Misty[0])
+ console.log (brock [2])
+ console.log (Jessie[1])
+ console . log(James[])
+
+let pokemons =( )
